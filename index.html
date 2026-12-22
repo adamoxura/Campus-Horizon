@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portes ouvertes | Campus Horizon</title>
+  <meta name="description" content="Découvrez les activités de la journée portes ouvertes du Campus Horizon.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Question 1 -->
+   <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">CAMPUS <span>HORIZON</span></p>
+      <nav aria-label="Navigation principale">
+        <!-- Question 2 -->
+         <a href="#accueil">accueil</a>
+         <a href="#activités">activités</a>
+         <a href="#inscription">inscription</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Question 4 -->
+  <main id="contenu">
+    <section class="hero" id="accueil" aria-labelledby="titre-accueil">
+      <div class="container">
+        <p class="eyebrow">Événement gratuit • 2026</p>
+        <h1 id="titre-accueil">Journée portes ouvertes</h1>
+        <p>Rencontrez notre équipe et découvrez des activités autour du numérique.</p>
+        <!-- Question 3 -->
+         <a class="bouton" href="#activités" >voir les activités</a>
+      </div>
+    </section>
+
+    <section id="activites" class="container section-block" aria-labelledby="titre-activites">
+      <h2 id="titre-activites">Nos activités</h2>
+      <div class="cards">
+        <article class="card">
+          <!-- Question 5 -->
+          <div class="card-body">
+             <img src="assets/atelier-web.svg" alt="atelier-web image">
+             <h3>Atelier Web</h3>
+            <p>Découvrez les bases du HTML et du CSS avec une démonstration interactive.</p>
+          </div>
+        </article>
+        <article class="card">
+          <!-- Question 6 -->
+          <div class="card-body">
+            <img src="assets/atelier-reseau.svg" alt="atelier-reseau image">
+            <h3>Atelier Réseaux</h3>
+            <p>Explorez comment les ordinateurs communiquent sur un réseau local.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="inscription" class="container section-block" aria-labelledby="titre-inscription">
+      <h2 id="titre-inscription">Inscription de démonstration</h2>
+      <p class="note">Formulaire fictif : utilisez uniquement des données de test.</p>
+      <form action="" method="get">
+       <label for="nom">Nom </label>
+       <input type="text" maxlength="40" minlength="3" name="nom" required=""/>
+       <br>
+       <label for="Courriel">Courriel </label>
+       <input id="email" name="email" required="" type="email"/>
+       <br>
+       <label for="activités">activités</label>
+       <select id="programme" name="activites">
+        <option value="choisir activite">choisir activite</option>
+        <option value="web">Atelier-Web</option>
+        <option value="reseaux">atelier-reseau</option>
+       </select>
+       <br>
+       <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Campus Horizon • Site pédagogique fictif • 2026</p></footer>
+</body>
+</html>
